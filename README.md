@@ -109,6 +109,8 @@ This work was supported by:
 
 We acknowledge [VSB – Technical University of Ostrava](https://www.vsb.cz/en) and [IT4Innovations National Supercomputing Center](https://www.it4i.cz/en), Czech Republic, for awarding this project (OPEN-37-29) access to the [LUMI supercomputer](https://www.lumi-supercomputer.eu/), owned by the [EuroHPC Joint Undertaking](https://eurohpc-ju.europa.eu/), hosted by [CSC](https://csc.fi/en/) (Finland) and the LUMI consortium, through the [Ministry of Education, Youth and Sports of the Czech Republic](https://msmt.gov.cz/) via the [e-INFRA CZ](https://www.e-infra.cz/en) project (ID: 90254).
 
-We acknowledge the [EuroHPC Joint Undertaking](https://eurohpc-ju.europa.eu/) for awarding the projects EHPC-DEV-2026D02-029 and EHPC-DEV-2026D11-041 access to the LUMI-G partition of LUMI, hosted by [CSC](https://csc.fi/en/) (Finland).
+We acknowledge the [EuroHPC Joint Undertaking](https://eurohpc-ju.europa.eu/) for awarding this project access to the EuroHPC supercomputer [LEONARDO](https://leonardo-supercomputer.cineca.eu/), hosted by [CINECA](https://www.cineca.it/en) (Italy) and the LEONARDO consortium through a EuroHPC Development Access call (project EHPC-DEV-2026D02-029).
+
+We acknowledge the [EuroHPC Joint Undertaking](https://eurohpc-ju.europa.eu/) for awarding this project access to the LUMI-G partition of the EuroHPC supercomputer [LUMI](https://www.lumi-supercomputer.eu/), hosted by [CSC](https://csc.fi/en/) (Finland) and the LUMI consortium through a EuroHPC Development Access call (project EHPC-DEV-2026D11-041).
 
 The access to the computational infrastructure of the OP VVV funded project CZ.02.1.01/0.0/0.0/16_019/0000765 [“Research Center for Informatics”](https://rci.cvut.cz/) is also gratefully acknowledged.
