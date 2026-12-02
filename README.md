@@ -11,8 +11,6 @@ Visual Recognition Group, FEE, Czech Technical University in Prague
   <img src="./teaser.png" alt="Teaser image" width="95%">
 </p>
 
-<sub><b>Locality and compositionality.</b> Left: the visual prompt with its training attribute phrase. Middle: what two of the learned prompt embeddings attend to. Right: test images, segmented with the training phrase or with a new phrase that changes the target identity.</sub>
-
 [![Project Page](https://img.shields.io/badge/-Project_Page-green.svg?colorA=333&logo=html5)](http://vrg.fel.cvut.cz/MySAM/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.01964-b31b1b.svg)](https://arxiv.org/abs/2612.01964)
 
