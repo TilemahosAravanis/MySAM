@@ -13,6 +13,7 @@ Visual Recognition Group, FEE, Czech Technical University in Prague
 
 [![Project Page](https://img.shields.io/badge/-Project_Page-green.svg?colorA=333&logo=html5)](http://vrg.fel.cvut.cz/MySAM/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.01964-b31b1b.svg)](https://arxiv.org/abs/2612.01964)
+[![Papers with Code: SOTA on COCO-20^i (one-shot, training-free)](https://paperswithcode.co/api/v1/papers/2612.01964/leaderboard-badge.svg?eval=51880&live=1)](https://paperswithcode.co/api/v1/papers/2612.01964/leaderboard-badge-link?eval=51880)
 
 </div>
 
